@@ -1,0 +1,20 @@
+aws_region        = "us-east-1"
+project_name      = "ecommerce-3az"
+environment       = "prod"
+instance_type     = "t3.micro"
+min_size          = 3
+desired_capacity   = 3
+max_size          = 6
+db_instance_class  = "db.t3.micro"
+redis_node_type   = "cache.t3.micro"
+redis_replicas    = 2
+
+# Optional custom DNS. If empty, use the CloudFront generated domain.
+domain_name = ""
+
+# Optional CI/CD skeleton.
+enable_cicd = false
+# github_connection_arn = "arn:aws:codestar-connections:us-east-1:123456789012:connection/xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"
+# github_owner = "your-github-user"
+# github_repo = "your-repo"
+# github_branch = "main"
